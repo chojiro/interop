@@ -1,6 +1,6 @@
 {
   "name": "@agent-interop/workspace-history",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "type": "module",
   "description": "Adds read-only Codex conversations to the DeepSeek Harness workspace tree.",
   "license": "MIT",
